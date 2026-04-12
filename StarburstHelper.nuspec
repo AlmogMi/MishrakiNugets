@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>YourCompany.StarburstHelper</id>
+    <version>1.0.0</version>
+    <title>Starburst Helper for .NET Framework</title>
+    <authors>YourCompany Development Team</authors>
+    <owners>YourCompany</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>A production-ready helper library for connecting to and querying Starburst data warehouse from .NET Framework 4.6.1 applications. Supports automatic environment detection, parameterized queries, and secure credential management via environment variables.</description>
+    <summary>Helper library for Starburst data warehouse queries with automatic Test/Production environment switching.</summary>
+    <releaseNotes>
+      Version 1.0.0 - Initial Release
+      - Auto-detect Test/Production environments from configuration
+      - Environment variable-based credential management
+      - Support for SELECT queries (DataTable/DataSet)
+      - Support for INSERT/UPDATE/DELETE commands
+      - Support for scalar queries with type casting
+      - Parameterized query support for SQL injection protection
+      - Connection pooling and reuse
+      - Custom StarburstException with query context
+      - SSL/TLS secure connections
+      - Full XML documentation for IntelliSense
+    </releaseNotes>
+    <copyright>Copyright © YourCompany 2026</copyright>
+    <tags>starburst database odbc data-warehouse sql query helper</tags>
+    <dependencies>
+      <group targetFramework=".NETFramework4.6.1">
+        <dependency id="System.Configuration.ConfigurationManager" version="4.7.0" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="StarburstHelper.cs" target="src\StarburstHelper.cs" />
+    <file src="StarburstException.cs" target="src\StarburstException.cs" />
+    <file src="README.md" target="README.md" />
+    <file src="UsageExamples.cs" target="src\Examples\UsageExamples.cs" />
+  </files>
+</package>

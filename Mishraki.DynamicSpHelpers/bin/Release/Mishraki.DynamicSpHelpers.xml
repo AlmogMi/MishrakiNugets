@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Mishraki.DynamicSpHelpers</name>
+    </assembly>
+    <members>
+        <member name="M:Mishraki.DynamicSpHelpers.Converters.SerializeNull2EmptyConverter`1.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Object,Newtonsoft.Json.JsonSerializer)">
+            <summary>
+            Execute when des_is->T
+            </summary>
+            <param name="reader"></param>
+            <param name="objectType"></param>
+            <param name="existingValue"></param>
+            <param name="serializer"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Mishraki.DynamicSpHelpers.Converters.SerializeNull2EmptyConverter`1.WriteJson(Newtonsoft.Json.JsonWriter,System.Object,Newtonsoft.Json.JsonSerializer)">
+             <summary>
+            
+             </summary>
+             <param name="writer"></param>
+             <param name="value"></param>
+             <param name="serializer"></param>
+        </member>
+        <member name="T:Mishraki.DynamicSpHelpers.Extensions.PropertyInfoExt">
+            <summary>
+            Represents an extension method that checks whether a property is needed in Oracle.
+            </summary>
+        </member>
+        <member name="M:Mishraki.DynamicSpHelpers.Extensions.PropertyInfoExt.IsNeededInOracle(System.Reflection.PropertyInfo)">
+            <summary>
+            Checks whether a property is needed in Oracle.
+            </summary>
+            <param name="oa">The property to check.</param>
+            <returns>A value indicating whether the property is needed in Oracle.</returns>
+        </member>
+        <member name="M:Mishraki.DynamicSpHelpers.Extensions.PropertyInfoExt.IsNeededInOracle(System.Reflection.ParameterInfo)">
+            <summary>
+            Checks whether a parameter is needed in Oracle.
+            </summary>
+            <param name="oa">The parameter to check.</param>
+            <returns>A value indicating whether the parameter is needed in Oracle.</returns>
+        </member>
+        <member name="M:Mishraki.DynamicSpHelpers.Extensions.PropertyInfoExt.IsNumberFormat(System.Reflection.PropertyInfo)">
+            <summary>
+            Checks whether a property has a number format.
+            </summary>
+            <param name="pi">The property to check.</param>
+            <returns>A value indicating whether the property has a number format.</returns>
+        </member>
+        <member name="T:Mishraki.DynamicSpHelpers.Helpers.ParameterAdapter">
+            <summary>
+            Represents a utility class for adapting parameters and retrieving initial properties of an object.
+            </summary>
+        </member>
+        <member name="M:Mishraki.DynamicSpHelpers.Helpers.ParameterAdapter.GetAllInitProps``1(``0)">
+            <summary>
+            Returns an <see cref="!:IEnumerable&lt;object&gt;"/> representing the initial properties of the given instance.
+            </summary>
+            <typeparam name="T">The type of the instance.</typeparam>
+            <param name="instance">The instance whose initial properties are being retrieved.</param>
+            <returns>An <see cref="!:IEnumerable&lt;object&gt;"/> representing the initial properties of the instance.</returns>
+        </member>
+        <member name="M:Mishraki.DynamicSpHelpers.Helpers.ParameterAdapter.Adapt2DalParams(System.Object[])">
+            <summary>
+            Adapts the given parameters to the required format for a data access layer (DAL) and returns a list of objects.
+            </summary>
+            <param name="args">The parameters to be adapted.</param>
+            <returns>A list of objects representing the adapted parameters.</returns>
+        </member>
+        <member name="M:Mishraki.DynamicSpHelpers.Helpers.ParameterAdapter.ToIEnumrableParameters(System.Dynamic.ExpandoObject)">
+            <summary>
+            Converts an <see cref="T:System.Dynamic.ExpandoObject"/> to an <see cref="!:IEnumerable&lt;object&gt;"/> of objects representing the properties and their values.
+            </summary>
+            <param name="expando">The <see cref="T:System.Dynamic.ExpandoObject"/> to convert.</param>
+            <returns>An <see cref="!:IEnumerable&lt;object&gt;"/> of objects representing the properties and their values.</returns>
+        </member>
+        <member name="M:Mishraki.DynamicSpHelpers.Helpers.ParameterAdapter.CreateParam(System.String,System.Object)">
+            <summary>
+            Creates a parameter object with the given name and value.
+            </summary>
+            <param name="name">The name of the parameter.</param>
+            <param name="value">The value of the parameter.</param>
+            <returns>A parameter object with the given name and value.</returns>
+        </member>
+        <member name="T:Mishraki.DynamicSpHelpers.Oracle.OracleParamConvert`1">
+            <summary>
+            The IConvertible constraint supposed to accept only 
+            Boolean, SByte, Byte, Int16, UInt16, Int32, UInt32, Int64, UInt64,
+            Single, Double, Decimal, DateTime, Char, and String
+            </summary>
+            <typeparam name="T"></typeparam>    
+            
+            <summary>
+            Represents a parameter convertor for Oracle database.
+            </summary>
+            <typeparam name="T">The type of the parameter value.</typeparam>
+        </member>
+        <member name="P:Mishraki.DynamicSpHelpers.Oracle.OracleParamConvert`1.VariableValue">
+            <summary>
+            The IConvertible constraint supposed to accept only 
+            Boolean, SByte, Byte, Int16, UInt16, Int32, UInt32, Int64, UInt64,
+            Single, Double, Decimal, DateTime, Char, and String
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+    </members>
+</doc>

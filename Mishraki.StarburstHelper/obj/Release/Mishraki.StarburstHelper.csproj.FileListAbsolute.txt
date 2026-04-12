@@ -1,0 +1,7 @@
+H:\Desktop\Mine\MyProjects\Mishraki.Nugets\Mishraki.StarburstHelper\bin\Release\Mishraki.StarburstHelper.xml
+H:\Desktop\Mine\MyProjects\Mishraki.Nugets\Mishraki.StarburstHelper\bin\Release\Mishraki.StarburstHelper.dll
+H:\Desktop\Mine\MyProjects\Mishraki.Nugets\Mishraki.StarburstHelper\bin\Release\Mishraki.StarburstHelper.pdb
+H:\Desktop\Mine\MyProjects\Mishraki.Nugets\Mishraki.StarburstHelper\obj\Release\Mishraki.StarburstHelper.csproj.AssemblyReference.cache
+H:\Desktop\Mine\MyProjects\Mishraki.Nugets\Mishraki.StarburstHelper\obj\Release\Mishraki.StarburstHelper.csproj.CoreCompileInputs.cache
+H:\Desktop\Mine\MyProjects\Mishraki.Nugets\Mishraki.StarburstHelper\obj\Release\Mishraki.StarburstHelper.dll
+H:\Desktop\Mine\MyProjects\Mishraki.Nugets\Mishraki.StarburstHelper\obj\Release\Mishraki.StarburstHelper.pdb

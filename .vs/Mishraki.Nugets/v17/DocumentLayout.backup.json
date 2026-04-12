@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|h:\\desktop\\mine\\myprojects\\mishraki.nugets\\mishraki.dynamicsphelpers\\helpers\\parameteradapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\helpers\\parameteradapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\mishraki.dynamicsphelpers\\oracle\\oracleparamconvert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\oracle\\oracleparamconvert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\mishraki.dynamicsphelpers\\oracle\\idbparameter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\oracle\\idbparameter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\mishraki.dynamicsphelpers\\extensions\\ienumrableext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\extensions\\ienumrableext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\mishraki.dynamicsphelpers\\attributes\\isnumberformatattr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\attributes\\isnumberformatattr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\mishraki.dynamicsphelpers\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\mishraki.dynamicsphelpers\\api_documentation.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\api_documentation.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\mishraki.dynamicsphelpers\\extensions\\typeext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\extensions\\typeext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\mishraki.dynamicsphelpers\\extensions\\propertyinfoext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\extensions\\propertyinfoext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\mishraki.dynamicsphelpers\\attributes\\noneedinoracleattr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\attributes\\noneedinoracleattr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\mishraki.dynamicsphelpers\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5B44F1-D177-4B5B-9829-752C95A335FD}|Mishraki.DynamicSpHelpers\\Mishraki.DynamicSpHelpers.csproj|solutionrelative:mishraki.dynamicsphelpers\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 288,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Readme.md",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Readme.md",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\Readme.md",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Readme.md",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\Readme.md",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAiwEkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-07-06T17:52:36.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OracleParamConvert.cs",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Oracle\\OracleParamConvert.cs",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\Oracle\\OracleParamConvert.cs",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Oracle\\OracleParamConvert.cs",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\Oracle\\OracleParamConvert.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T05:51:31.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IDBParameter.cs",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Oracle\\IDBParameter.cs",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\Oracle\\IDBParameter.cs",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Oracle\\IDBParameter.cs",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\Oracle\\IDBParameter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T05:51:30.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ParameterAdapter.cs",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Helpers\\ParameterAdapter.cs",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\Helpers\\ParameterAdapter.cs",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Helpers\\ParameterAdapter.cs",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\Helpers\\ParameterAdapter.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAwwIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T04:59:00.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IsNumberFormatAttr.cs",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Attributes\\IsNumberFormatAttr.cs",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\Attributes\\IsNumberFormatAttr.cs",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Attributes\\IsNumberFormatAttr.cs",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\Attributes\\IsNumberFormatAttr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T05:51:00.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PropertyInfoExt.cs",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Extensions\\PropertyInfoExt.cs",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\Extensions\\PropertyInfoExt.cs",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Extensions\\PropertyInfoExt.cs",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\Extensions\\PropertyInfoExt.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T05:51:23.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEnumrableExt.cs",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Extensions\\IEnumrableExt.cs",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\Extensions\\IEnumrableExt.cs",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Extensions\\IEnumrableExt.cs",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\Extensions\\IEnumrableExt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T04:58:48.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "API_Documentation.md",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\API_Documentation.md",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\API_Documentation.md",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\API_Documentation.md",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\API_Documentation.md",
+              "ViewState": "AgIAAIgAAAAAAAAAAABIwKUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-07-06T18:02:10.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NoNeedInOracleAttr.cs",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Attributes\\NoNeedInOracleAttr.cs",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\Attributes\\NoNeedInOracleAttr.cs",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Attributes\\NoNeedInOracleAttr.cs",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\Attributes\\NoNeedInOracleAttr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T05:51:08.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TypeExt.cs",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Extensions\\TypeExt.cs",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\Extensions\\TypeExt.cs",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Extensions\\TypeExt.cs",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\Extensions\\TypeExt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T04:58:57.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Class1.cs",
+              "RelativeDocumentMoniker": "Mishraki.DynamicSpHelpers\\Class1.cs",
+              "ToolTip": "H:\\Desktop\\Mine\\MyProjects\\Mishraki.Nugets\\Mishraki.DynamicSpHelpers\\Class1.cs",
+              "RelativeToolTip": "Mishraki.DynamicSpHelpers\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T04:58:34.247Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 264,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

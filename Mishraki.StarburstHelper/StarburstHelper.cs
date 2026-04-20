@@ -1149,7 +1149,7 @@ namespace Mishraki.StarburstHelper
             return result == null || result == DBNull.Value
                 ? default(T)
                 : (T)Convert.ChangeType(result, typeof(T));
-        }
+        }    
 
         /// <summary>
         /// Tests the connection to Starburst and returns true if successful.

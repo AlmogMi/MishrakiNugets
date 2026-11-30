@@ -11,6 +11,21 @@
 *.sln.docstates
 *.env
 
+
+# Ignore Visual Studio folders at ANY level (repo may be nested)
+**/.vs/
+**/.vshistory/
+**/.localhistory/
+
+# Ignore build artifacts at any depth
+**/obj/
+**/bin/
+
+# Visual Studio Copilot / tooling caches
+**/copilot-chat/
+
+
+
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
 

@@ -61,8 +61,13 @@
     <Compile Include="StarburstHelper.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Mishraki.StarburstHelper.nuspec" />
     <None Include="QUICKSTART.md" />
     <None Include="README.md" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PostBuildEvent>"C:\Tools\ConfuserEx\Confuser.CLI.exe" -n "C:\Tools\ConfuserEx\starburst.crproj"
+xcopy "$(ProjectDir)bin\Release\Obfuscated\*.dll" "$(ProjectDir)bin\Release\" /Y</PostBuildEvent>
+  </PropertyGroup>
 </Project>

@@ -93,7 +93,6 @@
         </member>
         <member name="T:Mishraki.StarburstHelper.StarburstException">
             <summary>
-            Custom exception for Starburst-related errors.
             Provides detailed error information including the query that caused the error.
             </summary>
         </member>
@@ -154,7 +153,6 @@
             <summary>
             Helper class for connecting to and executing queries against Starburst data warehouse.
             Supports Test and Production environments with automatic environment detection.
-            Supports both DSN-based and manual connection strings.
             Optimized for large datasets with streaming support.
             </summary>
         </member>
@@ -226,8 +224,6 @@
             </summary>
             <param name="query">The SQL SELECT query to execute.</param>
             <returns>DataTable containing the query results.</returns>
-            <exception cref="T:System.ArgumentNullException">Thrown when query is null or empty.</exception>
-            <exception cref="T:Mishraki.StarburstHelper.StarburstException">Thrown when query execution fails.</exception>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteQuery(System.String,System.Data.Odbc.OdbcParameter[])">
             <summary>
@@ -237,8 +233,6 @@
             <param name="query">The SQL SELECT query with parameter placeholders (?).</param>
             <param name="parameters">Array of parameters to bind to the query.</param>
             <returns>DataTable containing the query results.</returns>
-            <exception cref="T:System.ArgumentNullException">Thrown when query is null or empty.</exception>
-            <exception cref="T:Mishraki.StarburstHelper.StarburstException">Thrown when query execution fails.</exception>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteQueryDataSet(System.String)">
             <summary>
@@ -261,21 +255,9 @@
             Executes a query and returns an OdbcDataReader for streaming large result sets.
             IMPORTANT: The caller is responsible for disposing the returned OdbcDataReader.
             This is the most memory-efficient way to process large datasets.
-            
-            Usage:
-            using (var reader = helper.ExecuteReader(query))
-            {
-                while (reader.Read())
-                {
-                    // Process each row
-                    var value = reader["column_name"];
-                }
-            }
             </summary>
             <param name="query">The SQL SELECT query to execute.</param>
             <returns>OdbcDataReader for streaming results. Must be disposed by caller.</returns>
-            <exception cref="T:System.ArgumentNullException">Thrown when query is null or empty.</exception>
-            <exception cref="T:Mishraki.StarburstHelper.StarburstException">Thrown when query execution fails.</exception>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteReader(System.String,System.Data.Odbc.OdbcParameter[])">
             <summary>
@@ -286,8 +268,6 @@
             <param name="query">The SQL SELECT query with parameter placeholders (?).</param>
             <param name="parameters">Array of parameters to bind to the query.</param>
             <returns>OdbcDataReader for streaming results. Must be disposed by caller.</returns>
-            <exception cref="T:System.ArgumentNullException">Thrown when query is null or empty.</exception>
-            <exception cref="T:Mishraki.StarburstHelper.StarburstException">Thrown when query execution fails.</exception>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteAndProcess(System.String,System.Func{System.Data.IDataRecord,System.Boolean})">
             <summary>
@@ -298,8 +278,6 @@
             <param name="query">The SQL SELECT query to execute.</param>
             <param name="rowProcessor">Callback function to process each row. Return false to stop processing.</param>
             <returns>Total number of rows processed.</returns>
-            <exception cref="T:System.ArgumentNullException">Thrown when query or rowProcessor is null.</exception>
-            <exception cref="T:Mishraki.StarburstHelper.StarburstException">Thrown when query execution fails.</exception>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteAndProcess(System.String,System.Func{System.Data.IDataRecord,System.Boolean},System.Data.Odbc.OdbcParameter[])">
             <summary>
@@ -367,11 +345,6 @@
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.CloseConnection">
             <summary>
             Closes the current connection if open.
-            </summary>
-        </member>
-        <member name="M:Mishraki.StarburstHelper.StarburstHelper.Dispose">
-            <summary>
-            Releases all resources used by the StarburstHelper.
             </summary>
         </member>
     </members>

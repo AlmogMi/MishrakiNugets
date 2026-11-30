@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>AmConsultings.Mishraki.StarburstHelper</id>
+    <version>1.0.5</version>
+    <title>Starburst Helper for .NET Framework</title>
+    <authors>Mishraki Almog</authors>
+    <owners>AmConsultings</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>Production-ready helper library for Starburst</description>
+    <summary>Helper library for Starburst data warehouse queries with automatic Test/Production environment switching.</summary>
+    <releaseNotes>Version 1.0.0 - Initial Release
+			- Auto-detect Test/Production environments from configuration
+			- Environment variable-based credential management
+			- Support for SELECT queries (DataTable/DataSet)
+			- Support for INSERT/UPDATE/DELETE commands
+			- Support for scalar queries with type casting
+			- Parameterized query support for SQL injection protection
+			- Connection pooling and reuse
+			- Custom StarburstException with query context
+			- SSL/TLS secure connections
+			- Full XML documentation for IntelliSense</releaseNotes>
+    <copyright>Copyright ׳³ֲ³ײ²ֲ²׳²ֲ²ײ²ֲ²׳³ֲ²ײ²ֲ²׳²ֲ²ײ²ֲ© AmConsultings</copyright>
+    <tags>starburst database odbc data-warehouse sql query helper</tags>
+  </metadata>
+</package>

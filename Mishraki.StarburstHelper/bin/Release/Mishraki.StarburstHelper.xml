@@ -157,195 +157,180 @@
             </summary>
         </member>
         <member name="P:Mishraki.StarburstHelper.StarburstHelper.IsProduction">
-            <summary>
-            Gets whether the helper is connected to the Production environment.
-            </summary>
+            <summary>Gets whether connected to Production environment.</summary>
         </member>
         <member name="P:Mishraki.StarburstHelper.StarburstHelper.Environment">
-            <summary>
-            Gets the current environment name (Test or Production).
-            </summary>
+            <summary>Gets the current environment name: "Test" or "Production".</summary>
         </member>
         <member name="P:Mishraki.StarburstHelper.StarburstHelper.UsingDSN">
-            <summary>
-            Gets whether DSN mode is being used.
-            </summary>
+            <summary>Gets whether DSN mode is active.</summary>
         </member>
         <member name="P:Mishraki.StarburstHelper.StarburstHelper.Catalog">
-            <summary>
-            Gets the catalog being used (e.g., "hive").
-            </summary>
+            <summary>Gets the active catalog (e.g. "hive").</summary>
         </member>
         <member name="P:Mishraki.StarburstHelper.StarburstHelper.Schema">
-            <summary>
-            Gets the schema being used (e.g., "default").
-            </summary>
+            <summary>Gets the active schema (e.g. "default").</summary>
         </member>
         <member name="P:Mishraki.StarburstHelper.StarburstHelper.CommandTimeout">
             <summary>
-            Gets or sets the default command timeout in seconds (default: 30).
-            For large queries, increase this value.
+            Gets or sets the command timeout in seconds (default: 30).
+            Increase for large or complex queries.
             </summary>
         </member>
         <member name="P:Mishraki.StarburstHelper.StarburstHelper.DefaultFetchSize">
             <summary>
-            Gets or sets the default fetch size for data readers (default: 10000).
-            Larger values improve performance for big result sets but use more memory.
+            Gets or sets the fetch size for streaming readers (default: 10000).
+            Larger values improve throughput but use more memory.
             </summary>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.#ctor">
             <summary>
-            Initializes a new instance of StarburstHelper with automatic environment detection.
-            Environment is determined by the "StarburstEnvironment" appSettings key.
-            Connection mode (DSN vs Manual) is determined by "StarburstUseDSN" key.
-            Credentials are read from environment variables: STARBURST_USERNAME and STARBURST_PASSWORD.
+            Initializes StarburstHelper using app.config / web.config settings.
+            Reads StarburstEnvironment, StarburstUseDSN, StarburstCatalog, StarburstSchema.
+            Credentials must be set via SetupStarburst.ps1 as Machine-level environment variables.
             </summary>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.#ctor(System.Boolean,System.Boolean)">
             <summary>
-            Initializes a new instance of StarburstHelper with explicit environment specification.
+            Initializes StarburstHelper with explicit environment and connection mode.
             </summary>
-            <param name="useProduction">True for Production environment, False for Test.</param>
-            <param name="useDSN">True to use DSN connection, False for manual connection string.</param>
+            <param name="useProduction">True for Production, False for Test/Dev.</param>
+            <param name="useDSN">True to use ODBC DSN, False for manual connection string.</param>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.#ctor(System.Boolean,System.Boolean,System.String,System.String)">
             <summary>
-            Initializes a new instance of StarburstHelper with full configuration control.
+            Initializes StarburstHelper with full control over all settings.
+            Overrides app.config values for catalog and schema.
             </summary>
-            <param name="useProduction">True for Production environment, False for Test.</param>
-            <param name="useDSN">True to use DSN connection, False for manual connection string.</param>
-            <param name="catalog">Catalog name (default: "hive").</param>
-            <param name="schema">Schema name (default: "default").</param>
+            <param name="useProduction">True for Production, False for Test/Dev.</param>
+            <param name="useDSN">True to use ODBC DSN, False for manual connection string.</param>
+            <param name="catalog">Catalog name. Default: "hive".</param>
+            <param name="schema">Schema name. Default: "default".</param>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteQuery(System.String)">
             <summary>
-            Executes a SELECT query and returns the results as a DataTable.
-            Note: For very large result sets, consider using ExecuteReader() for better memory efficiency.
+            Executes a SELECT query and returns results as a DataTable.
+            For large result sets (&gt;100K rows) prefer ExecuteReader() or ExecuteAndProcess().
             </summary>
-            <param name="query">The SQL SELECT query to execute.</param>
-            <returns>DataTable containing the query results.</returns>
+            <param name="query">SQL SELECT query.</param>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteQuery(System.String,System.Data.Odbc.OdbcParameter[])">
             <summary>
-            Executes a parameterized SELECT query and returns the results as a DataTable.
-            Note: For very large result sets, consider using ExecuteReader() for better memory efficiency.
+            Executes a parameterized SELECT query and returns results as a DataTable.
+            For large result sets (&gt;100K rows) prefer ExecuteReader() or ExecuteAndProcess().
             </summary>
-            <param name="query">The SQL SELECT query with parameter placeholders (?).</param>
-            <param name="parameters">Array of parameters to bind to the query.</param>
-            <returns>DataTable containing the query results.</returns>
+            <param name="query">SQL SELECT query with ? placeholders.</param>
+            <param name="parameters">Parameters to bind to the query.</param>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteQueryDataSet(System.String)">
             <summary>
-            Executes a SELECT query and returns the results as a DataSet.
-            Useful for queries that return multiple result sets.
+            Executes a SELECT query and returns results as a DataSet.
             </summary>
-            <param name="query">The SQL SELECT query to execute.</param>
-            <returns>DataSet containing the query results.</returns>
+            <param name="query">SQL SELECT query.</param>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteQueryDataSet(System.String,System.Data.Odbc.OdbcParameter[])">
             <summary>
-            Executes a parameterized SELECT query and returns the results as a DataSet.
+            Executes a parameterized SELECT query and returns results as a DataSet.
             </summary>
-            <param name="query">The SQL SELECT query with parameter placeholders (?).</param>
-            <param name="parameters">Array of parameters to bind to the query.</param>
-            <returns>DataSet containing the query results.</returns>
+            <param name="query">SQL SELECT query with ? placeholders.</param>
+            <param name="parameters">Parameters to bind to the query.</param>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteReader(System.String)">
             <summary>
-            Executes a query and returns an OdbcDataReader for streaming large result sets.
-            IMPORTANT: The caller is responsible for disposing the returned OdbcDataReader.
-            This is the most memory-efficient way to process large datasets.
+            Executes a query and returns a streaming OdbcDataReader.
+            Most memory-efficient method for large datasets.
+            IMPORTANT: Caller must dispose the returned reader.
             </summary>
-            <param name="query">The SQL SELECT query to execute.</param>
-            <returns>OdbcDataReader for streaming results. Must be disposed by caller.</returns>
+            <param name="query">SQL SELECT query.</param>
+            <returns>OdbcDataReader — must be disposed by caller.</returns>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteReader(System.String,System.Data.Odbc.OdbcParameter[])">
             <summary>
-            Executes a parameterized query and returns an OdbcDataReader for streaming large result sets.
-            IMPORTANT: The caller is responsible for disposing the returned OdbcDataReader.
-            This is the most memory-efficient way to process large datasets.
+            Executes a parameterized query and returns a streaming OdbcDataReader.
+            Most memory-efficient method for large datasets.
+            IMPORTANT: Caller must dispose the returned reader.
             </summary>
-            <param name="query">The SQL SELECT query with parameter placeholders (?).</param>
-            <param name="parameters">Array of parameters to bind to the query.</param>
-            <returns>OdbcDataReader for streaming results. Must be disposed by caller.</returns>
+            <param name="query">SQL SELECT query with ? placeholders.</param>
+            <param name="parameters">Parameters to bind to the query.</param>
+            <returns>OdbcDataReader — must be disposed by caller.</returns>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteAndProcess(System.String,System.Func{System.Data.IDataRecord,System.Boolean})">
             <summary>
-            Executes a query and processes each row with a callback function.
-            This is memory-efficient and easy to use for large datasets.
-            The callback receives each row as an IDataRecord.
+            Executes a query and processes each row via a callback.
+            Memory-efficient and easy to use for large datasets.
+            Return false from the callback to stop processing early.
             </summary>
-            <param name="query">The SQL SELECT query to execute.</param>
-            <param name="rowProcessor">Callback function to process each row. Return false to stop processing.</param>
+            <param name="query">SQL SELECT query.</param>
+            <param name="rowProcessor">Called for each row. Return false to stop early.</param>
             <returns>Total number of rows processed.</returns>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteAndProcess(System.String,System.Func{System.Data.IDataRecord,System.Boolean},System.Data.Odbc.OdbcParameter[])">
             <summary>
-            Executes a parameterized query and processes each row with a callback function.
-            This is memory-efficient and easy to use for large datasets.
+            Executes a parameterized query and processes each row via a callback.
+            Memory-efficient and easy to use for large datasets.
+            Return false from the callback to stop processing early.
             </summary>
-            <param name="query">The SQL SELECT query with parameter placeholders (?).</param>
-            <param name="rowProcessor">Callback function to process each row. Return false to stop processing.</param>
-            <param name="parameters">Array of parameters to bind to the query.</param>
+            <param name="query">SQL SELECT query with ? placeholders.</param>
+            <param name="rowProcessor">Called for each row. Return false to stop early.</param>
+            <param name="parameters">Parameters to bind to the query.</param>
             <returns>Total number of rows processed.</returns>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteNonQuery(System.String)">
             <summary>
-            Executes a non-query command (INSERT, UPDATE, DELETE) and returns the number of affected rows.
+            Executes an INSERT, UPDATE, or DELETE command.
             </summary>
-            <param name="command">The SQL command to execute.</param>
-            <returns>The number of rows affected by the command.</returns>
+            <param name="command">SQL command.</param>
+            <returns>Number of rows affected.</returns>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteNonQuery(System.String,System.Data.Odbc.OdbcParameter[])">
             <summary>
-            Executes a parameterized non-query command (INSERT, UPDATE, DELETE) and returns the number of affected rows.
+            Executes a parameterized INSERT, UPDATE, or DELETE command.
             </summary>
-            <param name="command">The SQL command with parameter placeholders (?).</param>
-            <param name="parameters">Array of parameters to bind to the command.</param>
-            <returns>The number of rows affected by the command.</returns>
+            <param name="command">SQL command with ? placeholders.</param>
+            <param name="parameters">Parameters to bind to the command.</param>
+            <returns>Number of rows affected.</returns>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteScalar(System.String)">
             <summary>
-            Executes a query and returns a single scalar value (first column of first row).
-            Useful for COUNT, SUM, MAX, MIN queries or retrieving a single value.
+            Executes a query and returns the first column of the first row.
+            Ideal for COUNT, SUM, MAX, MIN queries.
             </summary>
-            <param name="query">The SQL query to execute.</param>
-            <returns>The scalar value returned by the query, or null if no results.</returns>
+            <param name="query">SQL query.</param>
+            <returns>Scalar value or null.</returns>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteScalar(System.String,System.Data.Odbc.OdbcParameter[])">
             <summary>
-            Executes a parameterized query and returns a single scalar value (first column of first row).
+            Executes a parameterized query and returns the first column of the first row.
+            Ideal for COUNT, SUM, MAX, MIN queries.
             </summary>
-            <param name="query">The SQL query with parameter placeholders (?).</param>
-            <param name="parameters">Array of parameters to bind to the query.</param>
-            <returns>The scalar value returned by the query, or null if no results.</returns>
+            <param name="query">SQL query with ? placeholders.</param>
+            <param name="parameters">Parameters to bind to the query.</param>
+            <returns>Scalar value or null.</returns>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.ExecuteScalar``1(System.String,System.Data.Odbc.OdbcParameter[])">
             <summary>
-            Executes a parameterized query and returns a single scalar value cast to the specified type.
+            Executes a parameterized query and returns the scalar result cast to type T.
+            Returns default(T) if result is null or DBNull.
             </summary>
-            <typeparam name="T">The type to cast the result to.</typeparam>
-            <param name="query">The SQL query with parameter placeholders (?).</param>
-            <param name="parameters">Array of parameters to bind to the query.</param>
-            <returns>The scalar value cast to type T, or default(T) if result is null.</returns>
+            <typeparam name="T">Target type (e.g. int, decimal, string).</typeparam>
+            <param name="query">SQL query with ? placeholders.</param>
+            <param name="parameters">Parameters to bind to the query.</param>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.TestConnection">
             <summary>
-            Tests the connection to Starburst and returns true if successful.
+            Tests the connection to Starburst.
             </summary>
-            <returns>True if connection is successful, false otherwise.</returns>
+            <returns>True if connection succeeds.</returns>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.TestConnection(System.String@)">
             <summary>
-            Tests the connection and returns detailed connection information.
+            Tests the connection to Starburst and returns a detailed status message.
             </summary>
-            <param name="errorMessage">Output parameter containing error details if connection fails.</param>
-            <returns>True if connection is successful, false otherwise.</returns>
+            <param name="errorMessage">Success or failure details.</param>
+            <returns>True if connection succeeds.</returns>
         </member>
         <member name="M:Mishraki.StarburstHelper.StarburstHelper.CloseConnection">
-            <summary>
-            Closes the current connection if open.
-            </summary>
+            <summary>Closes the active connection.</summary>
         </member>
     </members>
 </doc>

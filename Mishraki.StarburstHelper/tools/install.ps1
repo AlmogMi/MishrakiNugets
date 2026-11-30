@@ -8,10 +8,10 @@ param($installPath, $toolsPath, $package, $project)
 
 # -- Helper functions ---------------------------------------------------------
 
-function Write-NuGet-OK   { param($msg) Write-Host "[StarburstHelper] OK   $msg" -ForegroundColor Green }
+function Write-NuGet-OK   { param($msg) Write-Host "[StarburstHelper] OK   $msg" -ForegroundColor Green  }
 function Write-NuGet-Warn { param($msg) Write-Host "[StarburstHelper] WARN $msg" -ForegroundColor Yellow }
-function Write-NuGet-Info { param($msg) Write-Host "[StarburstHelper] INFO $msg" -ForegroundColor Gray }
-function Write-NuGet-Fail { param($msg) Write-Host "[StarburstHelper] FAIL $msg" -ForegroundColor Red }
+function Write-NuGet-Info { param($msg) Write-Host "[StarburstHelper] INFO $msg" -ForegroundColor Gray   }
+function Write-NuGet-Fail { param($msg) Write-Host "[StarburstHelper] FAIL $msg" -ForegroundColor Red    }
 
 # =============================================================================
 #  PART A -- Inject appSettings into web.config / app.config
@@ -45,9 +45,9 @@ if (-not $configPath) {
     Write-NuGet-Info "Add the following block to your config file manually:"
     Write-Host ""
     Write-Host "  <appSettings>" -ForegroundColor Yellow
-    Write-Host "    <add key=""StarburstEnvironment"" value=""Test"" />" -ForegroundColor Yellow
-    Write-Host "    <add key=""StarburstUseDSN""      value=""true"" />" -ForegroundColor Yellow
-    Write-Host "    <add key=""StarburstCatalog""     value=""hive"" />" -ForegroundColor Yellow
+    Write-Host "    <add key=""StarburstEnvironment"" value=""Test"" />"  -ForegroundColor Yellow
+    Write-Host "    <add key=""StarburstUseDSN""      value=""true"" />"  -ForegroundColor Yellow
+    Write-Host "    <add key=""StarburstCatalog""     value=""hive"" />"  -ForegroundColor Yellow
     Write-Host "    <add key=""StarburstSchema""      value=""default"" />" -ForegroundColor Yellow
     Write-Host "  </appSettings>" -ForegroundColor Yellow
     Write-Host ""
@@ -90,58 +90,19 @@ if (-not $configPath) {
 #  PART B -- DSN + env var check, then elevated setup if needed
 # =============================================================================
 
-# -- Team defaults (hardcoded) ------------------------------------------------
+# -- Team defaults (shown to developer as defaults in the setup window) -------
 
 $DEFAULT_TEST_HOST = "itci-starburst-01"
 $DEFAULT_TEST_PORT = "8443"
 $DEFAULT_PROD_HOST = "starburst-starburst.apps.itc-ocp-mdp.maman.iai"
 $DEFAULT_PROD_PORT = "443"
-$DEFAULT_USERNAME  = "appavi_bi"
-$DEFAULT_PASSWORD  = "Doklandosatfor56!"
-
-# -- Optional override params (leave all empty to use defaults) ---------------
-
-$TestHost = ""
-$TestPort = ""
-$ProdHost = ""
-$ProdPort = ""
-$Username = ""
-$Password = ""
-
-# -- Validation: all-or-nothing -----------------------------------------------
-
-$providedCount = @($TestHost,$TestPort,$ProdHost,$ProdPort,$Username,$Password) |
-    Where-Object { $_ -ne $null -and $_.Trim() -ne "" } |
-    Measure-Object | Select-Object -ExpandProperty Count
-
-if ($providedCount -eq 0) {
-    Write-NuGet-Info "No overrides provided - using team defaults."
-    $finalTestHost = $DEFAULT_TEST_HOST
-    $finalTestPort = $DEFAULT_TEST_PORT
-    $finalProdHost = $DEFAULT_PROD_HOST
-    $finalProdPort = $DEFAULT_PROD_PORT
-    $finalUsername = $DEFAULT_USERNAME
-    $finalPassword = $DEFAULT_PASSWORD
-} elseif ($providedCount -eq 6) {
-    Write-NuGet-Info "All 6 override values provided - using custom configuration."
-    $finalTestHost = $TestHost
-    $finalTestPort = $TestPort
-    $finalProdHost = $ProdHost
-    $finalProdPort = $ProdPort
-    $finalUsername = $Username
-    $finalPassword = $Password
-} else {
-    Write-NuGet-Fail "Partial overrides detected ($providedCount of 6 params set)."
-    Write-NuGet-Info "Provide ALL 6 params (TestHost,TestPort,ProdHost,ProdPort,Username,Password) or NONE."
-    return
-}
 
 # -- Check if already fully configured ----------------------------------------
 
-$dsnTestOK = Test-Path "HKLM:\SOFTWARE\ODBC\ODBC.INI\Starburst_avi_test"
-$dsnProdOK = Test-Path "HKLM:\SOFTWARE\ODBC\ODBC.INI\Starburst_avi_prod"
-$envUserOK = -not [string]::IsNullOrWhiteSpace([System.Environment]::GetEnvironmentVariable("STARBURST_USERNAME","Machine"))
-$envPassOK = -not [string]::IsNullOrWhiteSpace([System.Environment]::GetEnvironmentVariable("STARBURST_PASSWORD","Machine"))
+$dsnTestOK = Test-Path "HKLM:\SOFTWARE\ODBC\ODBC.INI\Starburst_dev"
+$dsnProdOK = Test-Path "HKLM:\SOFTWARE\ODBC\ODBC.INI\Starburst_prod"
+$envUserOK = -not [string]::IsNullOrWhiteSpace([System.Environment]::GetEnvironmentVariable("STARBURST_USERNAME", "Machine"))
+$envPassOK = -not [string]::IsNullOrWhiteSpace([System.Environment]::GetEnvironmentVariable("STARBURST_PASSWORD", "Machine"))
 
 if ($dsnTestOK -and $dsnProdOK -and $envUserOK -and $envPassOK) {
     Write-NuGet-OK "Machine already configured (DSNs + env vars exist) - skipping setup."
@@ -149,9 +110,7 @@ if ($dsnTestOK -and $dsnProdOK -and $envUserOK -and $envPassOK) {
     return
 }
 
-Write-NuGet-Info "First-time setup detected - launching elevated setup window..."
-
-# -- Locate Setup-Starburst.ps1 and launch elevated ---------------------------
+# -- Locate Setup-Starburst.ps1 -----------------------------------------------
 
 $setupScriptPath = Join-Path $toolsPath "Setup-Starburst.ps1"
 
@@ -161,9 +120,17 @@ if (-not (Test-Path $setupScriptPath)) {
     return
 }
 
-$argList = "-NoProfile -ExecutionPolicy Bypass -File `"$setupScriptPath`" -TestHost `"$finalTestHost`" -TestPort `"$finalTestPort`" -ProdHost `"$finalProdHost`" -ProdPort `"$finalProdPort`" -Username `"$finalUsername`" -Password `"$finalPassword`""
+# -- Launch elevated setup window ---------------------------------------------
 
+Write-NuGet-Info "First-time setup detected - launching elevated setup window..."
 Write-NuGet-Info "Requesting administrator privileges (UAC prompt)..."
+
+$argList = "-NoProfile -ExecutionPolicy Bypass -NoExit -File `"$setupScriptPath`" " +
+           "-DefaultTestHost `"$DEFAULT_TEST_HOST`" " +
+           "-DefaultTestPort `"$DEFAULT_TEST_PORT`" " +
+           "-DefaultProdHost `"$DEFAULT_PROD_HOST`" " +
+           "-DefaultProdPort `"$DEFAULT_PROD_PORT`""
+
 Start-Process powershell.exe -Verb RunAs -Wait -ArgumentList $argList
 
 Write-NuGet-Info "Elevated window closed."
